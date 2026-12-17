@@ -1,0 +1,13 @@
+{
+  "name": "sky-weather",
+  "version": "2.0.0",
+  "description": "Browser geolocation weather app with keyless official data ingestion backend and GitHub Actions store",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "ingest": "node backend/ingest.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

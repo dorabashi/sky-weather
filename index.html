@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>하늘날씨 — 브라우저 위치 기반 실시간 날씨</title>
+  <title>하늘날씨 — 공식 기상·환경·재난 데이터 통합 대시보드</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -64,9 +64,24 @@
       <button type="button" class="chip" data-lat="37.5665" data-lon="126.9780" data-name="서울">서울</button>
       <button type="button" class="chip" data-lat="35.1796" data-lon="129.0756" data-name="부산">부산</button>
       <button type="button" class="chip" data-lat="33.4996" data-lon="126.5312" data-name="제주">제주</button>
+      <button type="button" class="chip" data-lat="37.4563" data-lon="126.7052" data-name="인천">인천</button>
       <button type="button" class="chip" data-lat="35.6762" data-lon="139.6503" data-name="도쿄">도쿄</button>
       <button type="button" class="chip" data-lat="40.7128" data-lon="-74.0060" data-name="뉴욕">뉴욕</button>
     </div>
+
+    <section class="pipeline-bar" aria-label="백엔드 데이터 파이프라인 상태">
+      <div class="pipeline-info">
+        <span class="pipeline-badge" id="backendModeBadge">데이터 저장소 연결 중...</span>
+        <span class="pipeline-meta" id="backendMetaText">공식 API 적재 데이터 확인 중</span>
+      </div>
+      <button type="button" class="btn-ingest" id="ingestBtn" title="공식 API 데이터를 지금 다시 수집해 적재합니다">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M21 12a9 9 0 1 1-2.64-6.36"></path>
+          <path d="M21 3v6h-6"></path>
+        </svg>
+        <span>공식 데이터 수집</span>
+      </button>
+    </section>
 
     <div class="status-banner hidden" id="statusBanner" role="status" aria-live="polite">
       <span class="status-dot"></span>
@@ -78,7 +93,7 @@
       <section class="card hero-card" aria-label="현재 날씨">
         <div class="hero-main">
           <div class="location-meta">
-            <div class="location-badge" id="locationSourceBadge">브라우저 GPS</div>
+            <div class="location-badge" id="locationSourceBadge">데이터 로딩 중</div>
             <h2 class="location-name" id="locationName">위치 확인 중...</h2>
             <p class="location-sub" id="locationSub">--</p>
             <p class="updated-time" id="updatedTime">업데이트 대기 중</p>
@@ -129,7 +144,7 @@
         <div class="daily-list" id="dailyList"></div>
       </section>
 
-      <section class="card metrics-card" aria-label="상세 기상 정보">
+      <section class="card metrics-card" aria-label="상세 기상 및 대기질 정보">
         <div class="card-header">
           <h3>상세 기상 및 대기질</h3>
           <span class="card-sub" id="airQualityBadge">대기질 확인 중</span>
@@ -161,17 +176,74 @@
             <span class="metric-note" id="pm25Note">--</span>
           </article>
           <article class="metric-item">
-            <span class="metric-label">일출 / 일몰</span>
+            <span class="metric-label">오존(O₃) / NO₂</span>
+            <strong class="metric-value" id="gasVal">-- / --</strong>
+            <span class="metric-note" id="aqiNote">US AQI --</span>
+          </article>
+          <article class="metric-item metric-span-2">
+            <span class="metric-label">일출 / 일몰 · 기압</span>
             <strong class="metric-value" id="sunVal">--:-- / --:--</strong>
             <span class="metric-note" id="pressureNote">기압 -- hPa</span>
           </article>
         </div>
       </section>
+
+      <section class="card store-card" aria-label="백엔드 적재 데이터 및 관측 이력">
+        <div class="card-header">
+          <h3>백엔드 적재 현황 & 관측 이력</h3>
+          <span class="card-sub" id="storeCountLabel">적재된 지역 0곳</span>
+        </div>
+
+        <div class="store-cities-grid" id="storeCitiesGrid"></div>
+
+        <div class="history-section">
+          <div class="sub-header">
+            <h4 id="historyTitle">선택 지역 적재 스냅샷 이력</h4>
+            <span class="card-sub" id="historyCountSub">최근 관측 기록</span>
+          </div>
+          <div class="history-table-wrap">
+            <table class="history-table">
+              <thead>
+                <tr>
+                  <th>관측 시각</th>
+                  <th>기온</th>
+                  <th>체감</th>
+                  <th>습도</th>
+                  <th>풍속</th>
+                  <th>PM2.5</th>
+                  <th>AQI</th>
+                </tr>
+              </thead>
+              <tbody id="historyTableBody">
+                <tr>
+                  <td colspan="7" class="empty-cell">적재된 스냅샷을 불러오는 중입니다.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="card feed-card" aria-label="동아시아 지진 현황">
+        <div class="card-header">
+          <h3>동아시아 지진 현황</h3>
+          <span class="card-sub" id="usgsMeta">USGS 공식 피드 (M2.5+)</span>
+        </div>
+        <div class="feed-list" id="earthquakeList"></div>
+      </section>
+
+      <section class="card feed-card" aria-label="글로벌 자연재난 특이현상">
+        <div class="card-header">
+          <h3>글로벌 자연재난 특이현상</h3>
+          <span class="card-sub" id="nasaMeta">NASA EONET 공식 피드</span>
+        </div>
+        <div class="feed-list" id="naturalEventsList"></div>
+      </section>
     </main>
 
     <footer class="app-footer">
       <p>
-        브라우저 Geolocation API · 기상/대기질 데이터: Open-Meteo · 주소 변환: OpenStreetMap / BigDataCloud
+        백엔드 적재 파이프라인(Node.js + JSON Store) · 기상/대기질: Open-Meteo · 지진: USGS · 자연현상: NASA EONET
       </p>
     </footer>
   </div>
