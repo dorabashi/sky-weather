@@ -1,8 +1,11 @@
 const fs = require("fs");
+const os = require("os");
 const path = require("path");
 
 const DATA_DIR = path.resolve(__dirname, "..", "data");
-const STORE_PATH = path.join(DATA_DIR, "weather-store.json");
+const BUNDLED_STORE_PATH = path.join(DATA_DIR, "weather-store.json");
+const IS_VERCEL = Boolean(process.env.VERCEL);
+const STORE_PATH = IS_VERCEL ? path.join(os.tmpdir(), "weather-store.json") : BUNDLED_STORE_PATH;
 const MAX_HISTORY_PER_LOCATION = 48;
 const MAX_INGESTION_LOGS = 20;
 
@@ -34,10 +37,15 @@ function createEmptyStore() {
 
 function readStore() {
   try {
-    if (!fs.existsSync(STORE_PATH)) {
+    const targetPath = fs.existsSync(STORE_PATH)
+      ? STORE_PATH
+      : IS_VERCEL && fs.existsSync(BUNDLED_STORE_PATH)
+        ? BUNDLED_STORE_PATH
+        : null;
+    if (!targetPath) {
       return createEmptyStore();
     }
-    const raw = fs.readFileSync(STORE_PATH, "utf8");
+    const raw = fs.readFileSync(targetPath, "utf8");
     const parsed = JSON.parse(raw);
     return {
       ...createEmptyStore(),
@@ -57,7 +65,7 @@ function readStore() {
 }
 
 function writeStore(store) {
-  fs.mkdirSync(DATA_DIR, { recursive: true });
+  fs.mkdirSync(path.dirname(STORE_PATH), { recursive: true });
   const tmpPath = `${STORE_PATH}.tmp`;
   fs.writeFileSync(tmpPath, JSON.stringify(store, null, 2), "utf8");
   fs.renameSync(tmpPath, STORE_PATH);

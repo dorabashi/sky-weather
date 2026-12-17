@@ -9,6 +9,7 @@ const DEFAULT_LOCATION = {
 const state = {
   unit: loadUnit(),
   backendMode: "probing", // "node" | "static-store"
+  backendLabel: "백엔드 API 연동",
   staticStore: null,
   currentLocation: null,
   weatherData: null,
@@ -378,7 +379,10 @@ async function detectBackendAndStore() {
   try {
     const res = await fetch("/api/health", { cache: "no-store" });
     if (res.ok) {
+      const health = await res.json();
       state.backendMode = "node";
+      state.backendLabel =
+        health.mode === "vercel-serverless" ? "Vercel 서버리스 API 연동" : "Node.js 백엔드 API 연동";
       return;
     }
   } catch {
@@ -457,7 +461,7 @@ async function directReverseGeocode(lat, lon) {
 
 function renderPipelineBar() {
   const isNode = state.backendMode === "node";
-  els.backendModeBadge.textContent = isNode ? "Node.js 백엔드 API 연동" : "GitHub 저장소 적재 데이터";
+  els.backendModeBadge.textContent = isNode ? state.backendLabel : "GitHub 저장소 적재 데이터";
   els.backendModeBadge.classList.toggle("static-mode", !isNode);
 
   const meta = state.storeMeta;
