@@ -1,8 +1,8 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T09:59:58.487Z",
-    "totalRuns": 162,
+    "updatedAt": "2026-12-24T11:02:12.537Z",
+    "totalRuns": 163,
     "sources": [
       "Open-Meteo Forecast API (기상·예보)",
       "Open-Meteo Air Quality API (미세먼지·오존·AQI)",
@@ -18,11 +18,11 @@
       "lat": 37.5665,
       "lon": 126.978,
       "sourceLabel": "공식 배치 수집",
-      "updatedAt": "2026-12-24T09:59:58.487Z",
+      "updatedAt": "2026-12-24T11:02:12.537Z",
       "weather": {
         "latitude": 37.55,
         "longitude": 127,
-        "generationtime_ms": 0.8518695831298828,
+        "generationtime_ms": 0.5701780319213867,
         "utc_offset_seconds": 32400,
         "timezone": "Asia/Seoul",
         "timezone_abbreviation": "GMT+9",
@@ -41,17 +41,17 @@
           "wind_direction_10m": "°"
         },
         "current": {
-          "time": "2026-12-24T18:45",
+          "time": "2026-12-24T20:00",
           "interval": 900,
-          "temperature_2m": 3,
-          "relative_humidity_2m": 56,
-          "apparent_temperature": -0.3,
+          "temperature_2m": 2.4,
+          "relative_humidity_2m": 53,
+          "apparent_temperature": -1,
           "is_day": 0,
           "precipitation": 0,
           "weather_code": 3,
-          "surface_pressure": 1021.3,
-          "wind_speed_10m": 0.92,
-          "wind_direction_10m": 311
+          "surface_pressure": 1020.2,
+          "wind_speed_10m": 1.03,
+          "wind_direction_10m": 331
         },
         "hourly_units": {
           "time": "iso8601",
@@ -1000,7 +1000,7 @@
       "air": {
         "latitude": 37.6,
         "longitude": 127,
-        "generationtime_ms": 0.213623046875,
+        "generationtime_ms": 0.2624988555908203,
         "utc_offset_seconds": 32400,
         "timezone": "Asia/Seoul",
         "timezone_abbreviation": "GMT+9",
@@ -1016,17 +1016,29 @@
           "european_aqi": "EAQI"
         },
         "current": {
-          "time": "2026-12-24T18:00",
+          "time": "2026-12-24T20:00",
           "interval": 3600,
-          "pm10": 103.4,
-          "pm2_5": 96.9,
+          "pm10": 115.9,
+          "pm2_5": 109.9,
           "ozone": 0,
-          "nitrogen_dioxide": 71.1,
-          "us_aqi": 146,
-          "european_aqi": 83
+          "nitrogen_dioxide": 69,
+          "us_aqi": 153,
+          "european_aqi": 88
         }
       },
       "history": [
+        {
+          "capturedAt": "2026-12-24T11:02:12.537Z",
+          "observationTime": "2026-12-24T20:00",
+          "tempC": 2.4,
+          "feelsLikeC": -1,
+          "humidity": 53,
+          "windMs": 1,
+          "weatherCode": 3,
+          "pm10": 115.9,
+          "pm25": 109.9,
+          "usAqi": 153
+        },
         {
           "capturedAt": "2026-12-24T09:59:58.487Z",
           "observationTime": "2026-12-24T18:45",
@@ -1590,18 +1602,6 @@
           "pm10": 51.6,
           "pm25": 42.8,
           "usAqi": 160
-        },
-        {
-          "capturedAt": "2026-12-22T03:00:51.415Z",
-          "observationTime": "2026-12-22T12:00",
-          "tempC": 2.8,
-          "feelsLikeC": 0,
-          "humidity": 70,
-          "windMs": 0.7,
-          "weatherCode": 2,
-          "pm10": 62.9,
-          "pm25": 52.6,
-          "usAqi": 160
         }
       ]
     },
@@ -1612,11 +1612,11 @@
       "lat": 35.1796,
       "lon": 129.0756,
       "sourceLabel": "공식 배치 수집",
-      "updatedAt": "2026-12-24T09:59:58.487Z",
+      "updatedAt": "2026-12-24T11:02:12.537Z",
       "weather": {
         "latitude": 35.2,
         "longitude": 129.0625,
-        "generationtime_ms": 1.3488531112670898,
+        "generationtime_ms": 1.6241073608398438,
         "utc_offset_seconds": 32400,
         "timezone": "Asia/Seoul",
         "timezone_abbreviation": "GMT+9",
@@ -1635,17 +1635,17 @@
           "wind_direction_10m": "°"
         },
         "current": {
-          "time": "2026-12-24T18:45",
+          "time": "2026-12-24T20:00",
           "interval": 900,
-          "temperature_2m": 7.8,
-          "relative_humidity_2m": 65,
-          "apparent_temperature": 5.3,
+          "temperature_2m": 7.6,
+          "relative_humidity_2m": 72,
+          "apparent_temperature": 5,
           "is_day": 0,
           "precipitation": 0,
           "weather_code": 3,
-          "surface_pressure": 1022.1,
-          "wind_speed_10m": 1.35,
-          "wind_direction_10m": 48
+          "surface_pressure": 1020.7,
+          "wind_speed_10m": 1.7,
+          "wind_direction_10m": 45
         },
         "hourly_units": {
           "time": "iso8601",
@@ -2594,7 +2594,7 @@
       "air": {
         "latitude": 35.200005,
         "longitude": 129.1,
-        "generationtime_ms": 0.3814697265625,
+        "generationtime_ms": 0.21076202392578125,
         "utc_offset_seconds": 32400,
         "timezone": "Asia/Seoul",
         "timezone_abbreviation": "GMT+9",
@@ -2610,17 +2610,29 @@
           "european_aqi": "EAQI"
         },
         "current": {
-          "time": "2026-12-24T18:00",
+          "time": "2026-12-24T20:00",
           "interval": 3600,
-          "pm10": 56.2,
-          "pm2_5": 46.7,
-          "ozone": 18,
-          "nitrogen_dioxide": 61.8,
-          "us_aqi": 152,
-          "european_aqi": 61
+          "pm10": 64,
+          "pm2_5": 54.7,
+          "ozone": 21,
+          "nitrogen_dioxide": 57.8,
+          "us_aqi": 151,
+          "european_aqi": 62
         }
       },
       "history": [
+        {
+          "capturedAt": "2026-12-24T11:02:12.537Z",
+          "observationTime": "2026-12-24T20:00",
+          "tempC": 7.6,
+          "feelsLikeC": 5,
+          "humidity": 72,
+          "windMs": 1.7,
+          "weatherCode": 3,
+          "pm10": 64,
+          "pm25": 54.7,
+          "usAqi": 151
+        },
         {
           "capturedAt": "2026-12-24T09:59:58.487Z",
           "observationTime": "2026-12-24T18:45",
@@ -3184,18 +3196,6 @@
           "pm10": 32.6,
           "pm25": 25.6,
           "usAqi": 86
-        },
-        {
-          "capturedAt": "2026-12-22T03:00:51.415Z",
-          "observationTime": "2026-12-22T12:00",
-          "tempC": 6.3,
-          "feelsLikeC": 2.7,
-          "humidity": 56,
-          "windMs": 2.2,
-          "weatherCode": 0,
-          "pm10": 32.2,
-          "pm25": 25.3,
-          "usAqi": 85
         }
       ]
     },
@@ -3206,11 +3206,11 @@
       "lat": 33.4996,
       "lon": 126.5312,
       "sourceLabel": "공식 배치 수집",
-      "updatedAt": "2026-12-24T09:59:58.487Z",
+      "updatedAt": "2026-12-24T11:02:12.537Z",
       "weather": {
         "latitude": 33.5,
         "longitude": 126.5,
-        "generationtime_ms": 0.7452964782714844,
+        "generationtime_ms": 1.405477523803711,
         "utc_offset_seconds": 32400,
         "timezone": "Asia/Seoul",
         "timezone_abbreviation": "GMT+9",
@@ -3229,17 +3229,17 @@
           "wind_direction_10m": "°"
         },
         "current": {
-          "time": "2026-12-24T18:45",
+          "time": "2026-12-24T20:00",
           "interval": 900,
-          "temperature_2m": 11,
-          "relative_humidity_2m": 88,
+          "temperature_2m": 11.1,
+          "relative_humidity_2m": 89,
           "apparent_temperature": 8.7,
           "is_day": 0,
-          "precipitation": 0.13,
+          "precipitation": 0.2,
           "weather_code": 53,
-          "surface_pressure": 1015.5,
-          "wind_speed_10m": 4.02,
-          "wind_direction_10m": 109
+          "surface_pressure": 1014.8,
+          "wind_speed_10m": 4.27,
+          "wind_direction_10m": 106
         },
         "hourly_units": {
           "time": "iso8601",
@@ -4188,7 +4188,7 @@
       "air": {
         "latitude": 33.5,
         "longitude": 126.5,
-        "generationtime_ms": 0.3654956817626953,
+        "generationtime_ms": 0.3147125244140625,
         "utc_offset_seconds": 32400,
         "timezone": "Asia/Seoul",
         "timezone_abbreviation": "GMT+9",
@@ -4204,17 +4204,29 @@
           "european_aqi": "EAQI"
         },
         "current": {
-          "time": "2026-12-24T18:00",
+          "time": "2026-12-24T20:00",
           "interval": 3600,
-          "pm10": 14.5,
-          "pm2_5": 12,
-          "ozone": 67,
-          "nitrogen_dioxide": 14.1,
-          "us_aqi": 68,
-          "european_aqi": 34
+          "pm10": 12.5,
+          "pm2_5": 10.3,
+          "ozone": 66,
+          "nitrogen_dioxide": 13.8,
+          "us_aqi": 66,
+          "european_aqi": 31
         }
       },
       "history": [
+        {
+          "capturedAt": "2026-12-24T11:02:12.537Z",
+          "observationTime": "2026-12-24T20:00",
+          "tempC": 11.1,
+          "feelsLikeC": 8.7,
+          "humidity": 89,
+          "windMs": 4.3,
+          "weatherCode": 53,
+          "pm10": 12.5,
+          "pm25": 10.3,
+          "usAqi": 66
+        },
         {
           "capturedAt": "2026-12-24T09:59:58.487Z",
           "observationTime": "2026-12-24T18:45",
@@ -4778,18 +4790,6 @@
           "pm10": 19.2,
           "pm25": 14.1,
           "usAqi": 53
-        },
-        {
-          "capturedAt": "2026-12-22T03:00:51.415Z",
-          "observationTime": "2026-12-22T12:00",
-          "tempC": 10,
-          "feelsLikeC": 7.7,
-          "humidity": 59,
-          "windMs": 1,
-          "weatherCode": 1,
-          "pm10": 19.1,
-          "pm25": 14,
-          "usAqi": 52
         }
       ]
     },
@@ -4800,11 +4800,11 @@
       "lat": 37.4563,
       "lon": 126.7052,
       "sourceLabel": "공식 배치 수집",
-      "updatedAt": "2026-12-24T09:59:58.487Z",
+      "updatedAt": "2026-12-24T11:02:12.537Z",
       "weather": {
         "latitude": 37.45,
         "longitude": 126.6875,
-        "generationtime_ms": 1.107335090637207,
+        "generationtime_ms": 1.348733901977539,
         "utc_offset_seconds": 32400,
         "timezone": "Asia/Seoul",
         "timezone_abbreviation": "GMT+9",
@@ -4823,17 +4823,17 @@
           "wind_direction_10m": "°"
         },
         "current": {
-          "time": "2026-12-24T18:45",
+          "time": "2026-12-24T20:00",
           "interval": 900,
-          "temperature_2m": 2.4,
+          "temperature_2m": 2,
           "relative_humidity_2m": 60,
-          "apparent_temperature": -1.5,
+          "apparent_temperature": -2,
           "is_day": 0,
           "precipitation": 0,
           "weather_code": 3,
-          "surface_pressure": 1020.3,
-          "wind_speed_10m": 2.28,
-          "wind_direction_10m": 15
+          "surface_pressure": 1019.4,
+          "wind_speed_10m": 2.5,
+          "wind_direction_10m": 2
         },
         "hourly_units": {
           "time": "iso8601",
@@ -5782,7 +5782,7 @@
       "air": {
         "latitude": 37.5,
         "longitude": 126.70001,
-        "generationtime_ms": 0.396728515625,
+        "generationtime_ms": 0.2837181091308594,
         "utc_offset_seconds": 32400,
         "timezone": "Asia/Seoul",
         "timezone_abbreviation": "GMT+9",
@@ -5798,17 +5798,29 @@
           "european_aqi": "EAQI"
         },
         "current": {
-          "time": "2026-12-24T18:00",
+          "time": "2026-12-24T20:00",
           "interval": 3600,
-          "pm10": 103.4,
-          "pm2_5": 96.9,
+          "pm10": 115.9,
+          "pm2_5": 109.9,
           "ozone": 0,
-          "nitrogen_dioxide": 71.1,
-          "us_aqi": 146,
-          "european_aqi": 83
+          "nitrogen_dioxide": 69,
+          "us_aqi": 153,
+          "european_aqi": 88
         }
       },
       "history": [
+        {
+          "capturedAt": "2026-12-24T11:02:12.537Z",
+          "observationTime": "2026-12-24T20:00",
+          "tempC": 2,
+          "feelsLikeC": -2,
+          "humidity": 60,
+          "windMs": 2.5,
+          "weatherCode": 3,
+          "pm10": 115.9,
+          "pm25": 109.9,
+          "usAqi": 153
+        },
         {
           "capturedAt": "2026-12-24T09:59:58.487Z",
           "observationTime": "2026-12-24T18:45",
@@ -6372,18 +6384,6 @@
           "pm10": 51.6,
           "pm25": 42.8,
           "usAqi": 160
-        },
-        {
-          "capturedAt": "2026-12-22T03:00:51.415Z",
-          "observationTime": "2026-12-22T12:00",
-          "tempC": 4.1,
-          "feelsLikeC": 0.8,
-          "humidity": 71,
-          "windMs": 2.1,
-          "weatherCode": 2,
-          "pm10": 62.9,
-          "pm25": 52.6,
-          "usAqi": 160
         }
       ]
     },
@@ -6394,11 +6394,11 @@
       "lat": 35.6762,
       "lon": 139.6503,
       "sourceLabel": "공식 배치 수집",
-      "updatedAt": "2026-12-24T09:59:58.487Z",
+      "updatedAt": "2026-12-24T11:02:12.537Z",
       "weather": {
         "latitude": 35.7,
         "longitude": 139.625,
-        "generationtime_ms": 0.5519390106201172,
+        "generationtime_ms": 0.7181167602539062,
         "utc_offset_seconds": 32400,
         "timezone": "Asia/Tokyo",
         "timezone_abbreviation": "GMT+9",
@@ -6417,17 +6417,17 @@
           "wind_direction_10m": "°"
         },
         "current": {
-          "time": "2026-12-24T18:45",
+          "time": "2026-12-24T20:00",
           "interval": 900,
-          "temperature_2m": 10.6,
-          "relative_humidity_2m": 61,
-          "apparent_temperature": 8.1,
+          "temperature_2m": 9.7,
+          "relative_humidity_2m": 65,
+          "apparent_temperature": 7.2,
           "is_day": 0,
           "precipitation": 0,
           "weather_code": 0,
-          "surface_pressure": 1017.4,
-          "wind_speed_10m": 1.82,
-          "wind_direction_10m": 351
+          "surface_pressure": 1018.1,
+          "wind_speed_10m": 1.9,
+          "wind_direction_10m": 342
         },
         "hourly_units": {
           "time": "iso8601",
@@ -7376,7 +7376,7 @@
       "air": {
         "latitude": 35.700005,
         "longitude": 139.70001,
-        "generationtime_ms": 0.2732276916503906,
+        "generationtime_ms": 0.2611875534057617,
         "utc_offset_seconds": 32400,
         "timezone": "Asia/Tokyo",
         "timezone_abbreviation": "GMT+9",
@@ -7392,17 +7392,29 @@
           "european_aqi": "EAQI"
         },
         "current": {
-          "time": "2026-12-24T18:00",
+          "time": "2026-12-24T20:00",
           "interval": 3600,
-          "pm10": 75.2,
-          "pm2_5": 73.3,
-          "ozone": 2,
-          "nitrogen_dioxide": 87.8,
-          "us_aqi": 147,
-          "european_aqi": 74
+          "pm10": 49,
+          "pm2_5": 47.8,
+          "ozone": 0,
+          "nitrogen_dioxide": 89.1,
+          "us_aqi": 133,
+          "european_aqi": 75
         }
       },
       "history": [
+        {
+          "capturedAt": "2026-12-24T11:02:12.537Z",
+          "observationTime": "2026-12-24T20:00",
+          "tempC": 9.7,
+          "feelsLikeC": 7.2,
+          "humidity": 65,
+          "windMs": 1.9,
+          "weatherCode": 0,
+          "pm10": 49,
+          "pm25": 47.8,
+          "usAqi": 133
+        },
         {
           "capturedAt": "2026-12-24T09:59:58.487Z",
           "observationTime": "2026-12-24T18:45",
@@ -7966,18 +7978,6 @@
           "pm10": 48.2,
           "pm25": 47.8,
           "usAqi": 91
-        },
-        {
-          "capturedAt": "2026-12-21T23:47:17.995Z",
-          "observationTime": "2026-12-22T08:45",
-          "tempC": 1.5,
-          "feelsLikeC": -0.9,
-          "humidity": 94,
-          "windMs": 0.8,
-          "weatherCode": 1,
-          "pm10": 58.2,
-          "pm25": 57.9,
-          "usAqi": 86
         }
       ]
     },
@@ -7988,11 +7988,11 @@
       "lat": 40.7128,
       "lon": -74.006,
       "sourceLabel": "공식 배치 수집",
-      "updatedAt": "2026-12-24T09:59:58.487Z",
+      "updatedAt": "2026-12-24T11:02:12.537Z",
       "weather": {
         "latitude": 40.710335,
         "longitude": -73.99308,
-        "generationtime_ms": 2.112150192260742,
+        "generationtime_ms": 1.2232065200805664,
         "utc_offset_seconds": -18000,
         "timezone": "America/New_York",
         "timezone_abbreviation": "GMT-5",
@@ -8011,17 +8011,17 @@
           "wind_direction_10m": "°"
         },
         "current": {
-          "time": "2026-12-24T04:45",
+          "time": "2026-12-24T06:00",
           "interval": 900,
-          "temperature_2m": 14.8,
-          "relative_humidity_2m": 90,
-          "apparent_temperature": 10,
+          "temperature_2m": 14.9,
+          "relative_humidity_2m": 93,
+          "apparent_temperature": 9.9,
           "is_day": 0,
-          "precipitation": 0.6,
+          "precipitation": 0.4,
           "weather_code": 61,
-          "surface_pressure": 1008.8,
-          "wind_speed_10m": 10.98,
-          "wind_direction_10m": 153
+          "surface_pressure": 1006.8,
+          "wind_speed_10m": 11.88,
+          "wind_direction_10m": 149
         },
         "hourly_units": {
           "time": "iso8601",
@@ -8206,25 +8206,25 @@
             15.9,
             15.6,
             15.3,
-            15,
-            14.8,
-            14.7,
-            14.8,
+            15.2,
+            15.1,
+            14.9,
             14.9,
             15.1,
             15.4,
-            15,
-            16,
-            16.4,
-            16.6,
-            17.9,
-            17.5,
+            15.9,
+            15.9,
+            15.8,
             16.8,
-            16.1,
-            15.6,
-            15.4,
-            15,
-            14.8,
+            17.6,
+            17.2,
+            17.2,
+            16.9,
+            16.4,
+            15.7,
+            15.7,
+            15.7,
+            15.3,
             14.3,
             11.9,
             10.2,
@@ -8383,20 +8383,20 @@
             100,
             100,
             100,
-            96,
-            95,
-            81,
-            82,
-            78,
-            71,
-            59,
-            40,
-            53,
-            77,
+            100,
+            100,
             75,
+            78,
+            87,
+            88,
+            58,
+            36,
+            52,
+            79,
+            74,
             90,
-            100,
-            100,
+            88,
+            87,
             100,
             100,
             100,
@@ -8404,15 +8404,15 @@
             83,
             83,
             82,
-            48,
-            20,
+            52,
+            33,
             7,
             0,
             0,
             0,
             0,
             0,
-            0,
+            1,
             0,
             0,
             0,
@@ -8547,23 +8547,23 @@
             61,
             63,
             61,
-            61,
             63,
-            61,
             61,
             63,
             63,
+            63,
+            61,
             65,
             63,
-            51,
-            51,
-            61,
             53,
-            55,
+            53,
+            63,
+            63,
+            61,
             51,
             3,
-            51,
             61,
+            63,
             63,
             53,
             61,
@@ -8912,7 +8912,7 @@
             3
           ],
           "temperature_2m_max": [
-            17.9,
+            17.7,
             11.9,
             7.8,
             7.8,
@@ -8970,7 +8970,7 @@
       "air": {
         "latitude": 40.699997,
         "longitude": -74,
-        "generationtime_ms": 0.33164024353027344,
+        "generationtime_ms": 0.29206275939941406,
         "utc_offset_seconds": -18000,
         "timezone": "America/New_York",
         "timezone_abbreviation": "GMT-5",
@@ -8986,17 +8986,29 @@
           "european_aqi": "EAQI"
         },
         "current": {
-          "time": "2026-12-24T04:00",
+          "time": "2026-12-24T06:00",
           "interval": 3600,
-          "pm10": 8.4,
-          "pm2_5": 5.7,
-          "ozone": 84,
-          "nitrogen_dioxide": 8.3,
-          "us_aqi": 55,
-          "european_aqi": 32
+          "pm10": 5.8,
+          "pm2_5": 4.2,
+          "ozone": 76,
+          "nitrogen_dioxide": 16.3,
+          "us_aqi": 54,
+          "european_aqi": 28
         }
       },
       "history": [
+        {
+          "capturedAt": "2026-12-24T11:02:12.537Z",
+          "observationTime": "2026-12-24T06:00",
+          "tempC": 14.9,
+          "feelsLikeC": 9.9,
+          "humidity": 93,
+          "windMs": 11.9,
+          "weatherCode": 61,
+          "pm10": 5.8,
+          "pm25": 4.2,
+          "usAqi": 54
+        },
         {
           "capturedAt": "2026-12-24T09:59:58.487Z",
           "observationTime": "2026-12-24T04:45",
@@ -9560,24 +9572,12 @@
           "pm10": 12.7,
           "pm25": 10.5,
           "usAqi": 51
-        },
-        {
-          "capturedAt": "2026-12-22T03:00:51.415Z",
-          "observationTime": "2026-12-21T22:00",
-          "tempC": 4.8,
-          "feelsLikeC": -0.4,
-          "humidity": 28,
-          "windMs": 3.5,
-          "weatherCode": 0,
-          "pm10": 13.3,
-          "pm25": 11.1,
-          "usAqi": 51
         }
       ]
     }
   },
   "earthquakes": {
-    "updatedAt": "2026-12-24T09:59:58.487Z",
+    "updatedAt": "2026-12-24T11:02:12.537Z",
     "items": [
       {
         "id": "us7000u89g",
@@ -9662,7 +9662,7 @@
     ]
   },
   "naturalEvents": {
-    "updatedAt": "2026-12-24T09:59:58.487Z",
+    "updatedAt": "2026-12-24T11:02:12.537Z",
     "items": [
       {
         "id": "EONET_27376",
@@ -9755,6 +9755,15 @@
     ]
   },
   "ingestionLog": [
+    {
+      "runAt": "2026-12-24T11:02:12.537Z",
+      "trigger": "cli-batch",
+      "target": "6/6개 지역",
+      "locationCount": 6,
+      "earthquakeCount": 8,
+      "eventCount": 8,
+      "status": "ok"
+    },
     {
       "runAt": "2026-12-24T09:59:58.487Z",
       "trigger": "cli-batch",
@@ -9919,15 +9928,6 @@
     },
     {
       "runAt": "2026-12-23T13:15:18.163Z",
-      "trigger": "cli-batch",
-      "target": "6/6개 지역",
-      "locationCount": 6,
-      "earthquakeCount": 8,
-      "eventCount": 8,
-      "status": "ok"
-    },
-    {
-      "runAt": "2026-12-23T11:54:04.427Z",
       "trigger": "cli-batch",
       "target": "6/6개 지역",
       "locationCount": 6,
