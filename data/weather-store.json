@@ -1,8 +1,8 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T16:56:23.106Z",
-    "totalRuns": 343,
+    "updatedAt": "2027-01-01T17:46:22.592Z",
+    "totalRuns": 344,
     "sources": [
       "Open-Meteo Forecast API (기상·예보)",
       "Open-Meteo Air Quality API (미세먼지·오존·AQI)",
@@ -9577,7 +9577,7 @@
     }
   },
   "earthquakes": {
-    "updatedAt": "2027-01-01T16:56:23.106Z",
+    "updatedAt": "2027-01-01T17:46:22.592Z",
     "items": [
       {
         "id": "us7000u9ah",
@@ -9662,7 +9662,7 @@
     ]
   },
   "naturalEvents": {
-    "updatedAt": "2027-01-01T16:56:23.106Z",
+    "updatedAt": "2027-01-01T17:46:22.592Z",
     "items": [
       {
         "id": "EONET_27375",
@@ -9755,6 +9755,15 @@
     ]
   },
   "ingestionLog": [
+    {
+      "runAt": "2027-01-01T17:46:22.592Z",
+      "trigger": "cli-batch",
+      "target": "0/6개 지역",
+      "locationCount": 6,
+      "earthquakeCount": 8,
+      "eventCount": 8,
+      "status": "partial"
+    },
     {
       "runAt": "2027-01-01T16:56:23.106Z",
       "trigger": "cli-batch",
@@ -9919,15 +9928,6 @@
     },
     {
       "runAt": "2026-12-31T20:52:04.418Z",
-      "trigger": "cli-batch",
-      "target": "6/6개 지역",
-      "locationCount": 6,
-      "earthquakeCount": 8,
-      "eventCount": 8,
-      "status": "ok"
-    },
-    {
-      "runAt": "2026-12-31T19:53:19.512Z",
       "trigger": "cli-batch",
       "target": "6/6개 지역",
       "locationCount": 6,
